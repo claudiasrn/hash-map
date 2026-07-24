@@ -1,4 +1,4 @@
-import { LinkedList } from "./LinkedList";
+import { LinkedList } from "./LinkedList.js";
 
 export class HashMap {
 	constructor() {
@@ -125,11 +125,9 @@ export class HashMap {
 	}
 
 	clear() {
-		for (let i = 0; i < this.capacity; i++) {
-			this.buckets[i] = undefined;
-		}
-
+		this.buckets = new Array(16);
 		this.size = 0;
+		this.capacity = 16;
 	}
 
 	keys() {
