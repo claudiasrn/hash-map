@@ -15,11 +15,11 @@ A hash map (and hash set) implementation in JavaScript, built for [The Odin Proj
 - **`values()`** — returns an array of all values.
 - **`entries()`** — returns an array of `[key, value]` pairs.
 
+`main.js` populates a hash map, tests overwriting existing keys, triggers a resize, and exercises the remaining methods with `console.log`.
+
 ## HashSet (extra credit)
 
 Same underlying structure as `HashMap`, but stores only keys, no values — `set(key)`, `has(key)`, `remove(key)`, `length()`, `clear()`, `keys()`.
-
-`main.js` populates a hash map, tests overwriting existing keys, triggers a resize, and exercises the remaining methods with `console.log`.
 
 ## Stack
 
